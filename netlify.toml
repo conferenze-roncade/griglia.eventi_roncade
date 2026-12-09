@@ -1,0 +1,26 @@
+# Configurazione di pubblicazione su Netlify.
+[build]
+  publish = "public"
+  # Nessuna fase di build: l'agenda è HTML + JavaScript puro.
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[dev]
+  publish = "public"
+
+# Intestazioni di sicurezza. Le librerie PDF/Word e i caratteri sono caricati da questi CDN.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+    X-Robots-Tag = "noindex, nofollow"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob: https://cdnjs.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+
+[[headers]]
+  for = "/claude-shim.js"
+  [headers.values]
+    Cache-Control = "no-cache"

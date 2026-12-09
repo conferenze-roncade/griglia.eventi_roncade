@@ -1,0 +1,17 @@
+{
+  "name": "agenda-istituzionale",
+  "version": "1.0.0",
+  "description": "Agenda Istituzionale: raccolta delle locandine degli appuntamenti, griglia cronologica, archivio automatico, esportazione Word e PDF.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "esporta-dati": "node scripts/export-data.mjs",
+    "importa-dati": "node scripts/import-data.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
