@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-04T13:30:00.000Z",
+  "events": [
+    {
+      "id": "vsm4in6d3mvis6enktki",
+      "data": {
+        "city": "ONLINE",
+        "contact": "",
+        "createdAt": "2026-12-04T10:36:15.665Z",
+        "date": "2026-12-07",
+        "description": "",
+        "fileHash": "ddc66506e6d0de98b7c481e4bc15ed046b6c3979553f766eabdbc164e7dd2b3a",
+        "invitation": "",
+        "iscrizioneDate": "",
+        "link": "",
+        "organizer": "Sound - European Union",
+        "posterId": "dc35c75b7c5be74c58811b90fe9e7439",
+        "posterType": "image",
+        "rsvpDate": "",
+        "source": "locandina",
+        "thumbId": "",
+        "time": "15:00",
+        "title": "Virtual Policy Forum on EU Policies and Diversity Management - Small Town, Big Impact",
+        "type": "Convegno",
+        "updatedAt": "2026-12-04T10:55:06.246Z",
+        "venue": "",
+        "warnings": []
+      }
+    }
+  ],
+  "settings": null
+}
